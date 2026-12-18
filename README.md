@@ -4,7 +4,7 @@ Aplicación web interactiva con temática navideña para escribir cartas dirigid
 
 ## Información de despliegue y configuración
 
-- **URL en producción:** `[https://...run.app]` *(reemplazar con la URL real de Cloud Run)*
+- **URL en producción:** https://correspondencia-santa-pdtvhsfzmq-uc.a.run.app
 - **Servicio de datos:** Cloud Firestore (modo Native, colección `cartas`)
 - **System Prompt (`SANTA_SYSTEM_INSTRUCTION`):**
 
