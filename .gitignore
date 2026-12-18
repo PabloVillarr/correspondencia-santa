@@ -31,6 +31,12 @@ yarn-error.log*
 # Env files
 .env*
 
+# Credentials / JSON
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
